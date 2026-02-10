@@ -1,0 +1,110 @@
+header{
+    background-image: url("tsawe/5.jpeg");
+    background-size: 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: #ffffff;
+ height: 100vh;
+}
+body{
+    color: #ffffff;
+    font-family: sans-serif;
+}
+.linknav{
+   display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    flex-direction: row;
+    align-items: baseline;
+    align-content: center;
+    gap: 20px;
+    color: rgb(246, 246, 246);
+    text-decoration: none;
+}
+.Hi{
+        font-family: sans-serif;
+    display: flex;
+    justify-content: flex-start;
+    flex-wrap: nowrap;
+    align-content: flex-start;
+    flex-direction: column;
+    align-items: center;
+
+}
+.fo9{
+    background-color: #8a808091;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+    justify-content: space-between;
+}
+   .lcontactme{
+background-color: rgb(0, 255, 94);
+    color: #ffffff;
+    text-decoration: none;
+
+padding: 15px; 
+
+   }
+   body{
+    background-color: rgb(41, 41, 41);
+   }
+.info {
+      margin-top: 20px;
+    display: flex;
+    justify-content: space-around;
+    flex-direction: row-reverse;
+    gap: 20px;
+    flex-wrap: wrap;
+    
+}
+.wa7d{
+     margin-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+    gap: 20px;
+}
+.img{
+  width: 300px;
+  height: 350px;
+ 
+}   
+.info2{
+    display: flex;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.cv {
+    margin-top: 10px;
+    align-self: flex-start;
+    display: block;
+    text-align: center;
+}
+.joj {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+article{
+    background-color: #6561612b;
+    border-radius:7px;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    margin: 10px;
+    flex: 1;
+}
+.q, .q1, .q2 {
+     display: flex;
+    justify-content: center;
+    flex-direction: row;
+    width: 100%;
+    flex-wrap: wrap;
+    align-content: space-around;
+    align-items: stretch;
+    text-align: center;
+}
